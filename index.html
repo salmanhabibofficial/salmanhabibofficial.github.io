@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salman Habib | Senior WordPress &amp; Full-Stack Developer</title>
+<meta name="description" content="Salman Habib, Senior WordPress &amp; Full-Stack Developer in Karachi, Pakistan. 6+ years of experience, 200+ websites delivered or optimized for UAE and global clients. Custom themes and plugins, headless WordPress, WooCommerce, Shopify, React and Next.js.">
+<meta name="theme-color" content="#0f2a4a">
+<style>
+:root{
+  --navy:#0f2a4a; --navy-2:#173a66; --blue:#1f56b5; --blue-soft:#e8effb;
+  --ink:#1c2430; --muted:#58657a; --line:#dbe2ec; --bg:#f6f8fb; --white:#fff;
+  --radius:12px; --max:1080px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible{outline:3px solid #8fb2ee;outline-offset:2px;border-radius:6px}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+
+/* header */
+.nav{position:sticky;top:0;z-index:10;background:rgba(15,42,74,.97);backdrop-filter:blur(6px)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
+.nav .brand{color:#fff;font-weight:700;letter-spacing:.04em}
+.nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+.nav ul a{color:#cfdcf1;font-size:.93rem}
+.nav ul a:hover{color:#fff;text-decoration:none}
+
+/* hero */
+.hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-2) 100%);color:#fff;padding:72px 0 64px}
+.hero h1{font-size:clamp(2.2rem,6vw,3.6rem);line-height:1.1;margin:0 0 10px;letter-spacing:.01em}
+.hero .role{font-size:clamp(1.05rem,2.4vw,1.35rem);color:#b9cdee;margin:0 0 6px;font-weight:600}
+.hero .stack{color:#9fb7e0;margin:0 0 22px;font-size:.98rem}
+.hero p.lead{max-width:720px;color:#e3ecfa;font-size:1.06rem;margin:0 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:11px 20px;border-radius:999px;font-weight:600;font-size:.96rem;border:2px solid transparent}
+.btn:hover{text-decoration:none;transform:translateY(-1px)}
+.btn-primary{background:#fff;color:var(--navy)}
+.btn-ghost{border-color:#7f9fd3;color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.meta{margin-top:26px;color:#b9cdee;font-size:.95rem}
+
+/* stats */
+.stats{margin-top:-34px;position:relative}
+.stats .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.stat{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:18px;text-align:center;box-shadow:0 6px 18px rgba(15,42,74,.08)}
+.stat b{display:block;font-size:1.8rem;color:var(--navy)}
+.stat span{color:var(--muted);font-size:.9rem}
+
+section{padding:56px 0 8px}
+h2{font-size:1.55rem;color:var(--navy);margin:0 0 6px}
+h2+.sub{color:var(--muted);margin:0 0 22px}
+.rule{height:3px;width:46px;background:var(--blue);border-radius:2px;margin:0 0 18px}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.skill{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px}
+.skill h3{margin:0 0 8px;font-size:1rem;color:var(--navy)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{background:var(--blue-soft);color:#16408a;border-radius:999px;padding:3px 10px;font-size:.84rem}
+
+/* experience */
+.job{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;margin-bottom:14px}
+.job header{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.job h3{margin:0;font-size:1.05rem;color:var(--navy)}
+.job .co{color:var(--muted);font-size:.93rem}
+.job .when{color:var(--blue);font-weight:600;font-size:.92rem;white-space:nowrap}
+.job ul{margin:10px 0 0;padding-left:20px}
+.job li{margin:4px 0}
+
+/* project cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s}
+.card:hover{box-shadow:0 10px 26px rgba(15,42,74,.14);transform:translateY(-3px)}
+.card .shot{aspect-ratio:1000/486;background:#dfe6f1;overflow:hidden}
+.card .shot img{width:100%;height:100%;object-fit:cover;object-position:top}
+.card .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:4px;flex:1}
+.card h3{margin:0;font-size:1.02rem;color:var(--navy)}
+.card .url{font-size:.86rem;word-break:break-all}
+.card p{margin:4px 0 0;color:var(--muted);font-size:.92rem}
+.card a.cover{position:absolute;inset:0}
+.card{position:relative}
+.visit{margin-top:auto;padding-top:8px;font-weight:600;font-size:.9rem;color:var(--blue)}
+
+/* more sites */
+.sites{columns:4;column-gap:18px;margin:0;padding:0;list-style:none;font-size:.93rem}
+.sites li{margin:3px 0;break-inside:avoid}
+
+/* contact + footer */
+.contact{background:var(--navy);color:#fff;border-radius:16px;padding:34px 28px;margin:40px 0 0;text-align:center}
+.contact h2{color:#fff}
+.contact p{color:#cfdcf1;margin:0 0 20px}
+.contact .btns{justify-content:center}
+.contact .info{margin-top:20px;color:#b9cdee;font-size:.95rem}
+.contact .info a{color:#fff}
+footer{padding:26px 0 40px;text-align:center;color:var(--muted);font-size:.88rem}
+
+@media(max-width:900px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .sites{columns:3}
+}
+@media(max-width:640px){
+  .nav ul{gap:14px}
+  .nav ul li.hide-sm{display:none}
+  .stats .grid{grid-template-columns:repeat(2,1fr)}
+  .skills,.cards{grid-template-columns:1fr}
+  .sites{columns:2}
+  .hero{padding:52px 0 56px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <span class="brand">SALMAN HABIB</span>
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li class="hide-sm"><a href="#skills">Skills</a></li>
+      <li class="hide-sm"><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>Salman Habib</h1>
+    <p class="role">Senior WordPress &amp; Full-Stack Developer</p>
+    <p class="stack">PHP · Laravel · React / Next.js · Shopify</p>
+    <p class="lead">I have 6+ years of experience and have delivered or optimized 200+ websites. I build custom WordPress themes and plugins, headless WordPress platforms, and WooCommerce and Shopify stores for clients in the UAE and around the world. At Digital Gravity I lead projects from client requirements and Figma designs to hosting and launch, and I mentor junior developers.</p>
+    <div class="btns">
+      <a class="btn btn-primary" href="Salman-Habib-Resume-2027.pdf" download>Download Resume</a>
+      <a class="btn btn-ghost" href="#work">See my work</a>
+      <a class="btn btn-ghost" href="https://wa.me/923401819049" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn btn-ghost" href="mailto:salmanhabib3996@gmail.com">Email me</a>
+    </div>
+    <p class="meta">Karachi, Pakistan · Open to remote, hybrid or relocation</p>
+  </div>
+</header>
+
+<main>
+  <div class="stats">
+    <div class="wrap">
+      <div class="grid">
+        <div class="stat"><b>6+</b><span>Years of experience</span></div>
+        <div class="stat"><b>200+</b><span>Websites delivered or optimized</span></div>
+        <div class="stat"><b>50+</b><span>Live sites maintained and speed-optimized</span></div>
+        <div class="stat"><b>EN / AR</b><span>Bilingual websites (WPML)</span></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="work">
+    <div class="wrap">
+      <h2>Custom WordPress themes</h2>
+      <div class="rule"></div>
+      <p class="sub">Select any project to open the live website.</p>
+      <div class="cards">
+
+        <article class="card">
+          <div class="shot"><img src="images/khazna.jpg" width="1000" height="486" loading="lazy" alt="Khazna Data Centers website home page"></div>
+          <div class="body">
+            <h3>Khazna Data Centers</h3>
+            <a class="url" href="https://khaznadatacenters.com/" target="_blank" rel="noopener">khaznadatacenters.com</a>
+            <p>UAE data center provider. Custom theme, PHP, ACF Pro, REST API, English / Arabic.</p>
+            <span class="visit">Visit website →</span>
+          </div>
+          <a class="cover" href="https://khaznadatacenters.com/" target="_blank" rel="noopener" aria-label="Open Khazna Data Centers website"></a>
+        </article>
+
+        <article class="card">
+          <div class="shot"><img src="images/enaya.jpg" width="1000" height="486" loading="lazy" alt="Enaya program website home page"></div>
+          <div class="body">
+            <h3>Enaya</h3>
+            <a class="url" href="https://enayaprogram.ae/" target="_blank" rel="noopener">enayaprogram.ae</a>
+            <p>Dubai Government health program. Custom theme, ACF Pro, English / Arabic (WPML).</p>
+            <span class="visit">Visit website →</span>
+          </div>
+          <a class="cover" href="https://enayaprogram.ae/" target="_blank" rel="noopener" aria-label="Open Enaya website"></a>
+        </article>
+
+        <article class="card">
+          <div class="shot"><img src="images/heart-of-europe.jpg" width="1000" height="486" loading="lazy" alt="The Heart of Europe website home page"></div>
+          <div class="body">
+            <h3>The Heart of Europe</h3>
+            <a class="url" href="https://thoe.com/" target="_blank" rel="noopener">thoe.com</a>
+            <p>Luxury island destination, Dubai. Custom theme, ACF Pro, complex GSAP animation.</p>
+            <span class="visit">Visit website →</span>
+          </div>
+          <a class="cover" href="https://thoe.com/" target="_blank" rel="noopener" aria-label="Open The Heart of Europe website"></a>
+        </article>
+
+        <article class="card">
+          <div class="shot"><img src="images/ohana.jpg" width="1000" height="486" loading="lazy" alt="Ohana Development website home page"></div>
+          <div class="body">
+            <h3>Ohana Development</h3>
+            <a class="url" href="https://www.ohana.ae/" target="_blank" rel="noopener">ohana.ae</a>
+            <p>UAE real-estate developer. Custom theme built from Figma, ACF Pro, SCSS.</p>
+            <span class="visit">Visit website →</span>
+          </div>
+          <a class="cover" href="https://www.ohana.ae/" target="_blank" rel="noopener" aria-label="Open Ohana Development website"></a>
+        </article>
+
+        <article class="card">
+          <div class="shot"><img src="images/ala-developments.jpg" width="1000" height="486" loading="lazy" alt="ALA Developments website home page"></div>
+          <div class="body">
+            <h3>ALA Developments</h3>
+            <a class="url" href="https://aladevelopments.com/" target="_blank" rel="noopener">aladevelopments.com</a>
+            <p>Dubai real-estate developer. Custom theme, ACF Pro, GSAP ScrollTrigger animation.</p>
+            <span class="visit">Visit website →</span>
+          </div>
+          <a class="cover" href="https://aladevelopments.com/" target="_blank" rel="noopener" aria-label="Open ALA Developments website"></a>
+        </article>
+
+        <article class="card">
+          <div class="shot"><img src="images/laya-developers.jpg" width="1000" height="486" loading="lazy" alt="Laya Developers website home page"></div>
+          <div class="body">
+            <h3>Laya Developers</h3>
+            <a class="url" href="https://layadevelopers.com/" target="_blank" rel="noopener">layadevelopers.com</a>
+            <p>Dubai real-estate developer. Custom theme with project showcase pages.</p>
+            <span class="visit">Visit website →</span>
+          </div>
+          <a class="cover" href="https://layadevelopers.com/" target="_blank" rel="noopener" aria-label="Open Laya Developers website"></a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Shopify and WooCommerce stores</h2>
+      <div class="rule"></div>
+      <div class="cards">
+
+        <article class="card">
+          <div class="shot"><img src="images/kjo.jpg" width="1000" height="486" loading="lazy" alt="K-JO Shopify store home page"></div>
+          <div class="body">
+            <h3>K-JO</h3>
+            <a class="url" href="https://www.kjo.ae/" target="_blank" rel="noopener">kjo.ae</a>
+            <p>Shopify food store, Dubai. Custom Liquid sections.</p>
+            <span class="visit">Visit website →</span>
+          </div>
+          <a class="cover" href="https://www.kjo.ae/" target="_blank" rel="noopener" aria-label="Open K-JO store"></a>
+        </article>
+
+        <article class="card">
+          <div class="shot"><img src="images/biorganic.jpg" width="1000" height="486" loading="lazy" alt="Biorganic Shopify store products page"></div>
+          <div class="body">
+            <h3>Biorganic</h3>
+            <a class="url" href="https://www.biorganicstore.com/" target="_blank" rel="noopener">biorganicstore.com</a>
+            <p>Shopify organic grocery store, UAE. Custom app integration.</p>
+            <span class="visit">Visit website →</span>
+          </div>
+          <a class="cover" href="https://www.biorganicstore.com/" target="_blank" rel="noopener" aria-label="Open Biorganic store"></a>
+        </article>
+
+        <article class="card">
+          <div class="shot"><img src="images/tutu-dancewear.jpg" width="1000" height="486" loading="lazy" alt="Tutu Dancewear Shopify store home page"></div>
+          <div class="body">
+            <h3>Tutu Dancewear</h3>
+            <a class="url" href="https://www.tutudancewear.co.uk/" target="_blank" rel="noopener">tutudancewear.co.uk</a>
+            <p>Shopify dancewear store, UK. Core Web Vitals optimization.</p>
+            <span class="visit">Visit website →</span>
+          </div>
+          <a class="cover" href="https://www.tutudancewear.co.uk/" target="_blank" rel="noopener" aria-label="Open Tutu Dancewear store"></a>
+        </article>
+
+        <article class="card">
+          <div class="shot"><img src="images/kostyle.jpg" width="1000" height="486" loading="lazy" alt="KO Style WooCommerce store home page"></div>
+          <div class="body">
+            <h3>KO Style</h3>
+            <a class="url" href="https://kostyle.ae/" target="_blank" rel="noopener">kostyle.ae</a>
+            <p>WooCommerce boxing store. Elementor Pro, English / Italian / Arabic.</p>
+            <span class="visit">Visit website →</span>
+          </div>
+          <a class="cover" href="https://kostyle.ae/" target="_blank" rel="noopener" aria-label="Open KO Style store"></a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Customized WordPress themes</h2>
+      <div class="rule"></div>
+      <div class="cards">
+
+        <article class="card">
+          <div class="shot"><img src="images/net-real-estate.jpg" width="1000" height="486" loading="lazy" alt="NET Real Estate website home page"></div>
+          <div class="body">
+            <h3>NET Real Estate</h3>
+            <a class="url" href="https://netrealestate.com/" target="_blank" rel="noopener">netrealestate.com</a>
+            <p>Dubai property portal. Houzez child theme, Elementor.</p>
+            <span class="visit">Visit website →</span>
+          </div>
+          <a class="cover" href="https://netrealestate.com/" target="_blank" rel="noopener" aria-label="Open NET Real Estate website"></a>
+        </article>
+
+        <article class="card">
+          <div class="shot"><img src="images/tutino-yachts.jpg" width="1000" height="486" loading="lazy" alt="Tutino Yachts website home page"></div>
+          <div class="body">
+            <h3>Tutino Yachts</h3>
+            <a class="url" href="https://tutinoyachts.com/" target="_blank" rel="noopener">tutinoyachts.com</a>
+            <p>Yacht charter website. Child theme, Elementor.</p>
+            <span class="visit">Visit website →</span>
+          </div>
+          <a class="cover" href="https://tutinoyachts.com/" target="_blank" rel="noopener" aria-label="Open Tutino Yachts website"></a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>More live websites</h2>
+      <div class="rule"></div>
+      <ul class="sites">
+        <li><a href="https://zahrasignaturerealty.com/" target="_blank" rel="noopener">zahrasignaturerealty.com</a></li>
+        <li><a href="https://canadiancmc.com/" target="_blank" rel="noopener">canadiancmc.com</a></li>
+        <li><a href="https://almaskan.com/" target="_blank" rel="noopener">almaskan.com</a></li>
+        <li><a href="https://alrasheed.ae/" target="_blank" rel="noopener">alrasheed.ae</a></li>
+        <li><a href="https://ksapre.com/" target="_blank" rel="noopener">ksapre.com</a></li>
+        <li><a href="https://aramdxb.ae/" target="_blank" rel="noopener">aramdxb.ae</a></li>
+        <li><a href="https://thearabianuae.com/" target="_blank" rel="noopener">thearabianuae.com</a></li>
+        <li><a href="https://rushmore.ae/" target="_blank" rel="noopener">rushmore.ae</a></li>
+        <li><a href="https://metrobitcorp.com/" target="_blank" rel="noopener">metrobitcorp.com</a></li>
+        <li><a href="https://moneysecrets.ae/" target="_blank" rel="noopener">moneysecrets.ae</a></li>
+        <li><a href="https://prestigevaletparking.ae/" target="_blank" rel="noopener">prestigevaletparking.ae</a></li>
+        <li><a href="https://austral.ae/" target="_blank" rel="noopener">austral.ae</a></li>
+        <li><a href="https://happiworkplace.com/" target="_blank" rel="noopener">happiworkplace.com</a></li>
+        <li><a href="https://shahrabtravel.com/" target="_blank" rel="noopener">shahrabtravel.com</a></li>
+        <li><a href="https://sunnyremitfx.com/" target="_blank" rel="noopener">sunnyremitfx.com</a></li>
+        <li><a href="https://entropyffaavc.ae/" target="_blank" rel="noopener">entropyffaavc.ae</a></li>
+        <li><a href="https://fotoverifai.com/" target="_blank" rel="noopener">fotoverifai.com</a></li>
+        <li><a href="https://sparkholding.ae/" target="_blank" rel="noopener">sparkholding.ae</a></li>
+        <li><a href="https://sparkintegrated.ae/" target="_blank" rel="noopener">sparkintegrated.ae</a></li>
+        <li><a href="https://thehfgallery.com/" target="_blank" rel="noopener">thehfgallery.com</a></li>
+        <li><a href="https://fajrinteriors.com/" target="_blank" rel="noopener">fajrinteriors.com</a></li>
+        <li><a href="https://med-serve.com/" target="_blank" rel="noopener">med-serve.com</a></li>
+      </ul>
+      <p class="sub" style="margin-top:16px">My React / Next.js and Laravel project names are confidential under company policy. I am happy to show these skills in an interview or test task.</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <div class="rule"></div>
+      <div class="skills">
+        <div class="skill"><h3>WordPress &amp; CMS</h3><div class="tags"><span>Custom Themes</span><span>Custom Plugins</span><span>ACF Pro</span><span>Custom Post Types</span><span>Gutenberg</span><span>WooCommerce</span><span>Headless WordPress</span><span>REST API</span><span>GraphQL</span><span>WPML</span></div></div>
+        <div class="skill"><h3>Backend</h3><div class="tags"><span>PHP</span><span>Laravel</span><span>MySQL</span><span>REST API integration</span><span>PHPMailer / SMTP</span></div></div>
+        <div class="skill"><h3>Frontend</h3><div class="tags"><span>React.js</span><span>Next.js</span><span>JavaScript (ES6+)</span><span>TypeScript</span><span>jQuery</span><span>HTML5</span><span>CSS3</span><span>SCSS</span><span>Tailwind CSS</span><span>Bootstrap</span><span>GSAP</span><span>Figma to Code</span></div></div>
+        <div class="skill"><h3>E-Commerce</h3><div class="tags"><span>Shopify (Liquid)</span><span>Custom sections</span><span>App integrations</span><span>WooCommerce</span><span>Stripe</span><span>PayPal</span></div></div>
+        <div class="skill"><h3>Builders &amp; No-Code</h3><div class="tags"><span>Elementor Pro</span><span>WPBakery</span><span>Divi</span><span>Avada</span><span>Genesis</span><span>Webflow</span><span>Wix</span><span>Bubble.io</span></div></div>
+        <div class="skill"><h3>Hosting &amp; DevOps</h3><div class="tags"><span>cPanel</span><span>Plesk</span><span>Vercel</span><span>AWS S3</span><span>Nginx</span><span>DNS</span><span>Git</span><span>WP Rocket</span><span>Core Web Vitals</span><span>Speed optimization</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <h2>Experience</h2>
+      <div class="rule"></div>
+
+      <div class="job">
+        <header>
+          <div><h3>Sr. Frontend &amp; WordPress Developer (Team Lead)</h3><div class="co">Digital Gravity · Karachi, Pakistan</div></div>
+          <div class="when">May 2024 – Present</div>
+        </header>
+        <ul>
+          <li>Build enterprise WordPress / PHP platforms and Next.js / React portals for UAE and global corporate clients, including custom themes, plugins and backend logic.</li>
+          <li>Engineer headless WordPress setups with ACF Pro, GraphQL and REST APIs that feed Next.js frontends.</li>
+          <li>Turn Figma designs into pixel-perfect, responsive interfaces with React, SCSS and GSAP animation.</li>
+          <li>Lead client communication in English, define project scope and requirements, and mentor junior developers.</li>
+          <li>Fix cross-browser, API and speed issues; manage cPanel hosting, Vercel migrations, Nginx / DNS and AWS S3.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <header>
+          <div><h3>WordPress / Frontend Developer</h3><div class="co">TechStack Digital · Karachi, Pakistan</div></div>
+          <div class="when">Jan 2024 – Apr 2024</div>
+        </header>
+        <ul>
+          <li>Built custom WordPress themes and React templates with PHP, ACF Pro and REST APIs.</li>
+          <li>Delivered Shopify storefronts plus Webflow and Bubble.io projects.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <header>
+          <div><h3>Web / WordPress Developer</h3><div class="co">Concept Recall · Karachi, Pakistan</div></div>
+          <div class="when">Sep 2020 – Dec 2023</div>
+        </header>
+        <ul>
+          <li>Developed corporate websites and WooCommerce stores with modular PHP, child themes, Elementor Pro, Divi and WPBakery.</li>
+          <li>Maintained and speed-optimized 50+ live client websites, improving page loads and MySQL queries.</li>
+          <li>Integrated third-party REST APIs, PHPMailer / SMTP, custom post logic and backend security protocols.</li>
+          <li>Converted PSD, XD and Figma designs into responsive HTML5, CSS3, SCSS and JavaScript / jQuery.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <header>
+          <div><h3>BS Computer Science</h3><div class="co">UBIT, University of Karachi</div></div>
+          <div class="when">2019 – 2023</div>
+        </header>
+        <ul>
+          <li>Certifications: EC-Council Secure Full Stack MEAN Developer · Modern React.js &amp; Next.js Development · Successful Negotiation (University of Michigan)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap" id="contact">
+    <div class="contact">
+      <h2>Let's work together</h2>
+      <p>I would welcome a short call to talk about what your team needs.</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="mailto:salmanhabib3996@gmail.com">salmanhabib3996@gmail.com</a>
+        <a class="btn btn-ghost" href="https://wa.me/923401819049" target="_blank" rel="noopener">WhatsApp +92 340 1819049</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/salmanhabib2703" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-ghost" href="Salman-Habib-Resume-2027.pdf" download>Download Resume</a>
+      </div>
+      <div class="info">Karachi, Pakistan · Open to remote, hybrid or relocation</div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Salman Habib · Senior WordPress &amp; Full-Stack Developer</div>
+</footer>
+
+</body>
+</html>
