@@ -590,6 +590,13 @@ fieldset.field { border: 0; padding: 0; margin: 0; min-width: 0; }
 .segmented input:focus-visible + label { outline: 2px solid var(--gold); outline-offset: 2px; }
 .budget-field { display: grid; transition: opacity .4s var(--ease); }
 .budget-field[hidden] { display: none; }
+.budget-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.currency { display: inline-flex; padding: 3px; border-radius: 999px; border: 1px solid var(--line-2); background: rgba(255,255,255,.02); }
+.currency__btn { height: 30px; padding: 0 12px; border-radius: 999px; font-size: .78rem; font-weight: 600; color: var(--muted); transition: color .3s var(--ease), background-color .3s var(--ease); }
+.currency__btn.is-active { color: #15110a; background: var(--gold-grad); }
+.field__hint { font-size: .76rem; color: var(--dim); }
+.budget-field:not(.is-pkr) .field__hint { display: none; }
+@media (hover: hover) and (pointer: fine) { .currency__btn:not(.is-active):hover { color: var(--text); } }
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 .form__foot { display: grid; gap: 14px; }
 .form__privacy { font-size: .8rem; color: var(--dim); line-height: 1.55; }
