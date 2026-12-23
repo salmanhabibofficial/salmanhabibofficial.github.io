@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://salmanhabibofficial.github.io/sitemap.xml
+Sitemap: https://salmanhabib.vercel.app/sitemap.xml
