@@ -285,6 +285,25 @@ const CONTACT = {
   $$("input[name=inquiry]", form).forEach((r) => r.addEventListener("change", syncBudget));
   syncBudget();
 
+  // Budget currency toggle (USD default, PKR approximate)
+  const PKR_RATE = 280;
+  const budgetSelect = F("budget");
+  const fmtUSD = (n) => "$" + n.toLocaleString("en-US");
+  const fmtPKR = (n) => "Rs " + (n * PKR_RATE).toLocaleString("en-US");
+  const setCurrency = (cur) => {
+    $$(".currency__btn", form).forEach((b) => { const on = b.dataset.currency === cur; b.classList.toggle("is-active", on); b.setAttribute("aria-pressed", String(on)); });
+    budgetField.classList.toggle("is-pkr", cur === "PKR");
+    Array.from(budgetSelect.options).forEach((o) => {
+      const min = +o.dataset.min, max = o.dataset.max === "" ? null : +o.dataset.max;
+      if (!max && max !== null) { o.text = o.value = "Not sure yet"; return; }
+      const label = (fmt) => max === null ? fmt(min) + "+" : min === 0 ? "Under " + fmt(max) : fmt(min) + " – " + fmt(max);
+      o.text = cur === "PKR" ? label(fmtPKR) : label(fmtUSD);
+      o.value = cur === "PKR" ? `${label(fmtPKR)} (≈ ${label(fmtUSD)})` : label(fmtUSD);
+    });
+  };
+  $$(".currency__btn", form).forEach((b) => b.addEventListener("click", () => setCurrency(b.dataset.currency)));
+  setCurrency("USD");
+
   // Buttons elsewhere on the page can preselect the inquiry type
   $$("[data-inquiry]").forEach((a) => {
     a.addEventListener("click", () => {
