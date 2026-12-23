@@ -812,14 +812,24 @@
             </div>
           </fieldset>
           <div class="field budget-field" hidden>
-            <label for="f-budget">Estimated budget <span class="muted">(optional)</span></label>
+            <div class="budget-head">
+              <label for="f-budget">Estimated budget <span class="muted">(optional)</span></label>
+              <div class="currency" role="group" aria-label="Currency">
+                <button type="button" class="currency__btn is-active" data-currency="USD" aria-pressed="true">USD $</button>
+                <button type="button" class="currency__btn" data-currency="PKR" aria-pressed="false">PKR Rs</button>
+              </div>
+            </div>
             <select id="f-budget" name="budget">
-              <option value="Not sure yet">Not sure yet</option>
-              <option value="Under $500">Under $500</option>
-              <option value="$500 – $1,500">$500 – $1,500</option>
-              <option value="$1,500 – $5,000">$1,500 – $5,000</option>
-              <option value="$5,000+">$5,000+</option>
+              <option data-min="0" data-max="0">Not sure yet</option>
+              <option data-min="0" data-max="100">Under $100</option>
+              <option data-min="100" data-max="200">$100 – $200</option>
+              <option data-min="200" data-max="300">$200 – $300</option>
+              <option data-min="300" data-max="500">$300 – $500</option>
+              <option data-min="500" data-max="1500">$500 – $1,500</option>
+              <option data-min="1500" data-max="5000">$1,500 – $5,000</option>
+              <option data-min="5000" data-max="">$5,000+</option>
             </select>
+            <span class="field__hint">PKR amounts are approximate (1 USD ≈ 280 PKR).</span>
           </div>
           <div class="field"><label for="f-message">Message <i>*</i></label><textarea id="f-message" name="message" required maxlength="3000" placeholder="Tell me about the role or project: what you need, timeline and any links."></textarea><span class="field__err" aria-live="polite"></span></div>
           <div class="hp" aria-hidden="true"><label for="f-website">Website</label><input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
