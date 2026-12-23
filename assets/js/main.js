@@ -8,10 +8,10 @@
    Until they are filled in, the form opens the visitor's email app instead.
    ----------------------------------------------------------------------- */
 const CONTACT = {
-  emailjsPublicKey: "",          // Account → General → Public Key
-  emailjsServiceId: "",          // Email Services → your Gmail service ID
-  ownerTemplateId: "",           // Template that emails YOU the message
-  autoReplyTemplateId: "",       // Template that emails the VISITOR a confirmation
+  emailjsPublicKey: "kl_yHWEvJd-4yktjT", // Account → General → Public Key
+  emailjsServiceId: "service_gmail", // Email Services → your Gmail service ID
+  ownerTemplateId: "template_wsr2tyd", // Template that emails YOU the message
+  autoReplyTemplateId: "template_tr8r9x2", // Template that emails the VISITOR a confirmation
   myEmail: "salmanhabib3996@gmail.com",
   whatsapp: "923401819049"
 };
